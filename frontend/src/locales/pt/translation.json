@@ -1,0 +1,23 @@
+{
+  "app": {
+    "name": "TaskFlow",
+    "description": "Organize seus projetos e tarefas."
+  },
+  "navigation": {
+    "home": "Início",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "dashboard": "Painel"
+  },
+  "actions": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "create": "Criar"
+  },
+  "theme": {
+    "light": "Tema claro",
+    "dark": "Tema escuro"
+  }
+}
